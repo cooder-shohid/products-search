@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+.container {
+  @apply mx-auto px-4;
+  width: 500px;
+  height: 500px;
+  background-color: #f0f0f0;
+  justify-content: center;
+  align-items: center;
+  overflow-y: scroll;
+  
+  margin-top: 60px;
+  border-radius: 8px;
+}
+.search {
+  @apply mt-4;
+}
+.search-input {
+  @apply w-full px-4 py-2 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500;
+}
+.product-image {
+  @apply w-full h-48 object-cover rounded-md;
+  width: 150px;
+  height: 150px;
+  gap: 10px;
+  
+}
